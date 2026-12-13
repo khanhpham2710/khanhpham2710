@@ -30,7 +30,7 @@
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="Frontend technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind" alt="Frontend technologies" />
 
 ### Backend & Languages
 
@@ -42,7 +42,7 @@
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,linux,docker,flutter,hibernate,kafka,nginx,redis" alt="Development tools" />
 
 </div>
 
