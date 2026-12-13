@@ -52,6 +52,8 @@
 
 <div align="center">
 
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
+
 <img src="https://github-stats-extended.vercel.app/api?username=khanhpham2710&show_icons=true&theme=light_github" />
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=khanhpham2710&layout=compact&langs_count=5&theme=light_github" />
