@@ -29,16 +29,16 @@
 
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="33%" alt="khanhpham2710: passive skills"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/daily-light.svg"><img src="awaken/daily-dark.svg" width="33%" alt="khanhpham2710: daily quest"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/oracle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/oracle-light.svg"><img src="awaken/oracle-dark.svg" width="33%" alt="khanhpham2710: oracle scroll"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="32%" alt="khanhpham2710: passive skills"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/daily-light.svg"><img src="awaken/daily-dark.svg" width="32%" alt="khanhpham2710: daily quest"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/oracle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/oracle-light.svg"><img src="awaken/oracle-dark.svg" width="32%" alt="khanhpham2710: oracle scroll"></picture>
 </p>
 
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="33%" alt="khanhpham2710: contribution log"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/combat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/combat-light.svg"><img src="awaken/combat-dark.svg" width="33%" alt="khanhpham2710: combat record"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hours-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hours-light.svg"><img src="awaken/hours-dark.svg" width="33%" alt="khanhpham2710: hunting hours"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="32%" alt="khanhpham2710: contribution log"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/combat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/combat-light.svg"><img src="awaken/combat-dark.svg" width="32%" alt="khanhpham2710: combat record"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hours-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hours-light.svg"><img src="awaken/hours-dark.svg" width="32%" alt="khanhpham2710: hunting hours"></picture>
 </p>
 
 ---
