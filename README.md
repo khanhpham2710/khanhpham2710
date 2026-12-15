@@ -24,6 +24,9 @@
 
 ---
 
+<!-- AWAKEN:START -->
+<!-- AWAKEN:END -->
+
 ### 🛠️ Tech Stack
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,spring,express,nestjs" alt="Techstack" />
