@@ -1,6 +1,6 @@
 {
   "username": "khanhpham2710",
-  "layout": "classic",
+  "layout": "custom",
   "widgets": [
     "hunter",
     "status",
@@ -25,9 +25,7 @@
     "contribution",
     "combat",
     "hours",
-    "oracle",
     "activity",
-    "achievements",
     "runes"
   ],
   "theme": "solo_leveling",
