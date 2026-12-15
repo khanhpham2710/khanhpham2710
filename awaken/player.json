@@ -1,0 +1,200 @@
+{
+  "login": "khanhpham2710",
+  "level": 9,
+  "overall": "B",
+  "overallPercentile": 0.7644970426040658,
+  "layout": "classic",
+  "class": {
+    "name": "Blade Master",
+    "element": "Lightning",
+    "from": "TypeScript"
+  },
+  "title": "Weekend Warrior",
+  "stats": [
+    {
+      "code": "STR",
+      "value": 201,
+      "rank": "B",
+      "percentile": 0.8176229637669957
+    },
+    {
+      "code": "AGI",
+      "value": 75,
+      "rank": "S",
+      "percentile": 0.977527778168678
+    },
+    {
+      "code": "INT",
+      "value": 0,
+      "rank": "E",
+      "percentile": 0
+    },
+    {
+      "code": "VIT",
+      "value": 3,
+      "rank": "D",
+      "percentile": 0.507696117492914
+    },
+    {
+      "code": "LUK",
+      "value": 0,
+      "rank": "E",
+      "percentile": 0
+    },
+    {
+      "code": "CHA",
+      "value": 1,
+      "rank": "C",
+      "percentile": 0.6689367771328458
+    }
+  ],
+  "events": [],
+  "achievements": [
+    {
+      "id": "pull-shark",
+      "tier": 2,
+      "value": 70
+    },
+    {
+      "id": "quickdraw",
+      "tier": 3,
+      "value": 61
+    },
+    {
+      "id": "yolo",
+      "tier": 3,
+      "value": 70
+    },
+    {
+      "id": "relentless",
+      "tier": 1,
+      "value": 201
+    },
+    {
+      "id": "unbroken",
+      "tier": 1,
+      "value": 8
+    },
+    {
+      "id": "night-owl",
+      "tier": 0,
+      "value": 12
+    },
+    {
+      "id": "early-bird",
+      "tier": 2,
+      "value": 29
+    },
+    {
+      "id": "weekend-warrior",
+      "tier": 3,
+      "value": 59
+    },
+    {
+      "id": "gate-opener",
+      "tier": 0,
+      "value": 3
+    },
+    {
+      "id": "raider",
+      "tier": 2,
+      "value": 19
+    },
+    {
+      "id": "flawless",
+      "tier": 2,
+      "value": 93
+    },
+    {
+      "id": "healer",
+      "tier": 0,
+      "value": 0
+    },
+    {
+      "id": "polyglot",
+      "tier": 1,
+      "value": 4
+    },
+    {
+      "id": "star-collector",
+      "tier": 0,
+      "value": 0
+    },
+    {
+      "id": "beacon",
+      "tier": 0,
+      "value": 1
+    },
+    {
+      "id": "guild-hopper",
+      "tier": 0,
+      "value": 0
+    },
+    {
+      "id": "veteran",
+      "tier": 1,
+      "value": 2
+    },
+    {
+      "id": "berserker",
+      "tier": 0,
+      "value": 9
+    },
+    {
+      "id": "diligent",
+      "tier": 0,
+      "value": 30
+    },
+    {
+      "id": "daily-grinder",
+      "tier": 0,
+      "value": 1
+    },
+    {
+      "id": "perfect-week",
+      "tier": 0,
+      "value": 1
+    },
+    {
+      "id": "quest-hunter",
+      "tier": 0,
+      "value": 3
+    },
+    {
+      "id": "boss-slayer",
+      "tier": 0,
+      "value": 0
+    },
+    {
+      "id": "escape-artist",
+      "tier": 0,
+      "value": 0
+    },
+    {
+      "id": "collector",
+      "tier": 0,
+      "value": 3
+    }
+  ],
+  "quests": {
+    "days": [
+      {
+        "date": "2026-12-14",
+        "cleared": 3,
+        "total": 3
+      }
+    ],
+    "perfectDays": 1,
+    "run": 1,
+    "bestRun": 1,
+    "questsDone": 3,
+    "bosses": [],
+    "escapes": 0,
+    "kinds": [
+      "contribute",
+      "commit",
+      "average"
+    ]
+  },
+  "syncedAt": "2026-12-15T12:39:09.056Z"
+}
