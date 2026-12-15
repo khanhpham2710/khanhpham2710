@@ -22,9 +22,8 @@
 * 🌱 Always learning new technologies and improving my development skills.
 * 🌍 Interested in **open-source projects** and collaborating with other developers.
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hunter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hunter-light.svg"><img src="awaken/hunter-dark.svg" width="100%" alt="khanhpham2710: hunter license"></picture>
-</p>
+<!-- AWAKEN:START -->
+<!-- AWAKEN:END -->
 
 ---
 
@@ -55,20 +54,6 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/status-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/status-light.svg"><img src="awaken/status-dark.svg" width="100%" alt="khanhpham2710: status window"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/quest-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/quest-light.svg"><img src="awaken/quest-dark.svg" width="49%" alt="khanhpham2710: active quest"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="49%" alt="khanhpham2710: passive skills"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="49%" alt="khanhpham2710: contribution log"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/combat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/combat-light.svg"><img src="awaken/combat-dark.svg" width="49%" alt="khanhpham2710: combat record"></picture>
-</p>
 
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
 
