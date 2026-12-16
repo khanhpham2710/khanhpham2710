@@ -2,7 +2,7 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7652044152597267,
+  "overallPercentile": 0.7655215104827817,
   "layout": "custom",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 208,
+      "value": 211,
       "rank": "B",
-      "percentile": 0.8233899647619328
+      "percentile": 0.8257685786718858
     },
     {
       "code": "AGI",
@@ -48,7 +48,22 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "berserker",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-16T07:59:09.902Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-16T07:59:09.902Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 208
+      "value": 211
     },
     {
       "id": "unbroken",
@@ -83,12 +98,12 @@
     {
       "id": "early-bird",
       "tier": 2,
-      "value": 27
+      "value": 26
     },
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 55
+      "value": 54
     },
     {
       "id": "gate-opener",
@@ -137,8 +152,8 @@
     },
     {
       "id": "berserker",
-      "tier": 0,
-      "value": 9
+      "tier": 1,
+      "value": 12
     },
     {
       "id": "diligent",
@@ -148,17 +163,17 @@
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "perfect-week",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 3
+      "value": 6
     },
     {
       "id": "boss-slayer",
@@ -172,29 +187,35 @@
     },
     {
       "id": "collector",
-      "tier": 0,
-      "value": 3
+      "tier": 1,
+      "value": 4
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 3,
         "total": 3
       }
     ],
-    "perfectDays": 1,
-    "run": 1,
-    "bestRun": 1,
-    "questsDone": 3,
+    "perfectDays": 2,
+    "run": 2,
+    "bestRun": 2,
+    "questsDone": 6,
     "bosses": [],
     "escapes": 0,
     "kinds": [
       "contribute",
       "commit",
-      "average"
+      "average",
+      "streak"
     ]
   },
-  "syncedAt": "2026-12-15T13:33:11.379Z"
+  "syncedAt": "2026-12-16T07:59:09.902Z"
 }
