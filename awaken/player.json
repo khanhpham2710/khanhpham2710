@@ -2,20 +2,20 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.765834190838472,
+  "overallPercentile": 0.7664467874304851,
   "layout": "custom",
   "class": {
-    "name": "Blade Master",
-    "element": "Lightning",
-    "from": "TypeScript"
+    "name": "Holy Knight",
+    "element": "Light",
+    "from": "Java"
   },
   "title": "Weekend Warrior",
   "stats": [
     {
       "code": "STR",
-      "value": 214,
+      "value": 220,
       "rank": "B",
-      "percentile": 0.828094042200619
+      "percentile": 0.8325922953054633
     },
     {
       "code": "AGI",
@@ -90,12 +90,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 214
+      "value": 220
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 11
+      "value": 12
     },
     {
       "id": "night-owl",
@@ -105,12 +105,12 @@
     {
       "id": "early-bird",
       "tier": 2,
-      "value": 28
+      "value": 29
     },
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 53
+      "value": 55
     },
     {
       "id": "gate-opener",
@@ -165,12 +165,12 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 33
+      "value": 34
     },
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 3
+      "value": 4
     },
     {
       "id": "perfect-week",
@@ -180,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 11
+      "value": 14
     },
     {
       "id": "boss-slayer",
@@ -195,11 +195,16 @@
     {
       "id": "collector",
       "tier": 1,
-      "value": 4
+      "value": 5
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-19",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-18",
         "cleared": 1,
@@ -226,10 +231,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 3,
-    "run": 0,
+    "perfectDays": 4,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 11,
+    "questsDone": 14,
     "bosses": [
       "2026-12-14"
     ],
@@ -238,8 +243,9 @@
       "contribute",
       "commit",
       "average",
-      "streak"
+      "streak",
+      "weekend"
     ]
   },
-  "syncedAt": "2026-12-18T21:04:21.404Z"
+  "syncedAt": "2026-12-19T20:12:24.110Z"
 }
