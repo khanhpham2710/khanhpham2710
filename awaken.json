@@ -33,5 +33,6 @@
   "activity": "arise",
   "icons": "rune",
   "motion": "full",
-  "timezone": "Asia/Saigon"
+  "timezone": "Asia/Saigon",
+  "readme": null,
 }
