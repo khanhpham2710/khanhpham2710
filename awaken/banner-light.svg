@@ -38,6 +38,6 @@
 
 <path d="M18.4 4.8H835.3V121.5L821.5 135.3H4.8V18.4Z" fill="none" stroke="#6f8fc4" stroke-width="1.5"/>
 <path class="breathe" d="M825 1H839V15M1 125V139H15" fill="none" stroke="#1f5fd6" stroke-width="2"/>
-<text x="28" y="28" class="label" fill="#1f5fd6">[ SYSTEM NOTIFICATION ]</text><text x="812" y="28" class="code" fill="#4a5a7c" text-anchor="end">SESSION 2026-12-20</text>
+<text x="28" y="28" class="label" fill="#1f5fd6">[ SYSTEM NOTIFICATION ]</text><text x="812" y="28" class="code" fill="#4a5a7c" text-anchor="end">SESSION 2026-12-21</text>
 <clipPath id="bn10"><rect class="bn1t0" x="28" y="40" width="508" height="38"/></clipPath><text x="28" y="64" class="value" fill="#0d1830" style="font-size:24px" clip-path="url(#bn10)">Player khanhpham2710 has logged in.</text><clipPath id="bn11"><rect class="bn1t1" x="28" y="40" width="407.2" height="38"/></clipPath><text x="28" y="64" class="value" fill="#0d1830" style="font-size:24px" clip-path="url(#bn11)">Holy Knight · LV. 9 · rank B</text><clipPath id="bn12"><rect class="bn1t2" x="28" y="40" width="234.4" height="38"/></clipPath><text x="28" y="64" class="value" fill="#0d1830" style="font-size:24px" clip-path="url(#bn12)">Main skill: Java</text><rect class="blink" x="28" y="94" width="10" height="16" fill="#1f5fd6"/><text x="48" y="107" class="code" fill="#4a5a7c">@khanhpham2710 · LV. 9 · RANK B</text>
 </svg>
