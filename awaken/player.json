@@ -2,7 +2,7 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7676240253429589,
+  "overallPercentile": 0.7677193992131657,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 232,
+      "value": 233,
       "rank": "B",
-      "percentile": 0.8410216721828518
+      "percentile": 0.8416921829748122
     },
     {
       "code": "AGI",
@@ -48,15 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "boss-slayer",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-17T21:07:54.579Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -76,12 +68,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 232
+      "value": 233
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 16
+      "value": 17
     },
     {
       "id": "night-owl",
@@ -91,7 +83,7 @@
     {
       "id": "early-bird",
       "tier": 2,
-      "value": 28
+      "value": 27
     },
     {
       "id": "weekend-warrior",
@@ -151,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 38
+      "value": 39
     },
     {
       "id": "daily-grinder",
@@ -166,12 +158,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 23
+      "value": 25
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 1
+      "value": 2
     },
     {
       "id": "escape-artist",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 2,
@@ -240,8 +237,9 @@
     "perfectDays": 6,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 23,
+    "questsDone": 25,
     "bosses": [
+      "2026-12-21",
       "2026-12-14"
     ],
     "escapes": 0,
@@ -254,5 +252,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-23T21:54:31.407Z"
+  "syncedAt": "2026-12-24T21:57:17.192Z"
 }
