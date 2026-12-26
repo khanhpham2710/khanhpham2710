@@ -2,7 +2,7 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7679089406329166,
+  "overallPercentile": 0.768096896068142,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 235,
+      "value": 237,
       "rank": "B",
-      "percentile": 0.8430192077598133
+      "percentile": 0.8443278818314368
     },
     {
       "code": "AGI",
@@ -48,7 +48,22 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "daily-grinder",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-26T20:47:32.923Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-26T20:47:32.923Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,12 +83,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 235
+      "value": 237
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 18
+      "value": 19
     },
     {
       "id": "night-owl",
@@ -143,12 +158,12 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 40
+      "value": 41
     },
     {
       "id": "daily-grinder",
-      "tier": 0,
-      "value": 6
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "perfect-week",
@@ -158,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 27
+      "value": 30
     },
     {
       "id": "boss-slayer",
@@ -172,12 +187,17 @@
     },
     {
       "id": "collector",
-      "tier": 1,
-      "value": 6
+      "tier": 2,
+      "value": 7
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-26",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-25",
         "cleared": 2,
@@ -239,10 +259,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 6,
-    "run": 0,
+    "perfectDays": 7,
+    "run": 1,
     "bestRun": 3,
-    "questsDone": 27,
+    "questsDone": 30,
     "bosses": [
       "2026-12-21",
       "2026-12-14"
@@ -254,8 +274,9 @@
       "average",
       "streak",
       "weekend",
-      "two-repos"
+      "two-repos",
+      "star"
     ]
   },
-  "syncedAt": "2026-12-25T21:55:43.025Z"
+  "syncedAt": "2026-12-26T20:47:32.923Z"
 }
