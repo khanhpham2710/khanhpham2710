@@ -2,7 +2,7 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.768096896068142,
+  "overallPercentile": 0.7685600172617316,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 237,
+      "value": 242,
       "rank": "B",
-      "percentile": 0.8443278818314368
+      "percentile": 0.8475216566145295
     },
     {
       "code": "AGI",
@@ -83,12 +83,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 237
+      "value": 242
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 19
+      "value": 20
     },
     {
       "id": "night-owl",
@@ -98,12 +98,12 @@
     {
       "id": "early-bird",
       "tier": 2,
-      "value": 28
+      "value": 27
     },
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 55
+      "value": 57
     },
     {
       "id": "gate-opener",
@@ -158,12 +158,12 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 41
+      "value": 42
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "perfect-week",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 30
+      "value": 33
     },
     {
       "id": "boss-slayer",
@@ -188,11 +188,16 @@
     {
       "id": "collector",
       "tier": 2,
-      "value": 7
+      "value": 8
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-27",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-26",
         "cleared": 3,
@@ -259,10 +264,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 7,
-    "run": 1,
+    "perfectDays": 8,
+    "run": 2,
     "bestRun": 3,
-    "questsDone": 30,
+    "questsDone": 33,
     "bosses": [
       "2026-12-21",
       "2026-12-14"
@@ -275,8 +280,9 @@
       "streak",
       "weekend",
       "two-repos",
-      "star"
+      "star",
+      "mp"
     ]
   },
-  "syncedAt": "2026-12-26T20:47:32.923Z"
+  "syncedAt": "2026-12-27T21:23:45.975Z"
 }
