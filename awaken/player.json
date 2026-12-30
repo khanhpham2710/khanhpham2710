@@ -2,7 +2,7 @@
   "login": "khanhpham2710",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7689237602967454,
+  "overallPercentile": 0.7691034467522624,
   "layout": "custom",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 246,
+      "value": 248,
       "rank": "B",
-      "percentile": 0.8499993988366173
+      "percentile": 0.8512134238409456
     },
     {
       "code": "AGI",
@@ -83,12 +83,12 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 246
+      "value": 248
     },
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 22
+      "value": 23
     },
     {
       "id": "night-owl",
@@ -158,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 44
+      "value": 45
     },
     {
       "id": "daily-grinder",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 38
+      "value": 40
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-29",
         "cleared": 2,
@@ -277,7 +282,7 @@
     "perfectDays": 9,
     "run": 0,
     "bestRun": 3,
-    "questsDone": 38,
+    "questsDone": 40,
     "bosses": [
       "2026-12-21",
       "2026-12-14"
@@ -294,5 +299,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-29T22:40:56.259Z"
+  "syncedAt": "2026-12-30T22:44:24.692Z"
 }
